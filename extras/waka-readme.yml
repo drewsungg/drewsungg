@@ -1,0 +1,32 @@
+# Optional: adds a coding-time stats block (like the one on vincent-qc's profile).
+# To turn it on:
+#   1. Make a free account at https://wakatime.com and install its plugin in your editor.
+#   2. Copy your API key from https://wakatime.com/settings/api-key
+#   3. In this repo: Settings -> Secrets and variables -> Actions -> New repository secret
+#      Name: WAKATIME_API_KEY   Value: <your key>
+#   4. Move this file to .github/workflows/waka-readme.yml
+#   5. Actions tab -> "Waka Readme" -> Run workflow (after that it runs daily on its own)
+
+name: Waka Readme
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 0 * * *" # every day at midnight UTC
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    name: Update README with WakaTime stats
+    runs-on: ubuntu-latest
+    steps:
+      - uses: athul/waka-readme@master
+        with:
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+          SHOW_TITLE: true
+          SHOW_TOTAL: true
+          TIME_RANGE: all_time
+          LANG_COUNT: 6
+          COMMIT_MESSAGE: Update WakaTime stats
