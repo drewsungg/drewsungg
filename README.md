@@ -27,7 +27,7 @@ I'm an incoming MTS at **Abundant**, where I'll be working on RL research and bu
 
 Previously, I was a research fellow at **Anthropic** on the Frontier Red Team.
 
-I'm interested in preventing concentration-of-power risks from AI. I'd like powerful AI to benefit lots of people, not just a select few.
+I'm interested in preventing concentration of power from AI. I'd like the frontier to stay competitive, with many players, open and closed, not just a select few.
 
 Always happy to chat!
 
