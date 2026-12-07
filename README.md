@@ -27,7 +27,7 @@ I'm an incoming MTS at **Abundant**, where I'll be working on RL research and bu
 
 Previously, I was a research fellow at **Anthropic** on the Frontier Red Team.
 
-My ideal future has a competitive frontier with many players, open and closed source. People should be free to use whatever models they want, however they'd like.
+My ideal future has a competitive frontier with many players, open and closed source. People should be free to use whatever models they want, however they'd like. I think distributed power is the best safeguard we have.
 
 Always happy to chat!
 
