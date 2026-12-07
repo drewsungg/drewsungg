@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="20" viewBox="0 0 900 20" role="img" aria-label="divider">
+<style>
+</style>
+<defs>
+  <linearGradient id="ln" x1="0" x2="1">
+    <stop offset="0" stop-color="#8b949e" stop-opacity="0"/>
+    <stop offset=".2" stop-color="#8b949e" stop-opacity=".45"/>
+    <stop offset=".8" stop-color="#8b949e" stop-opacity=".45"/>
+    <stop offset="1" stop-color="#8b949e" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="gl" x1="0" x2="1">
+    <stop offset="0" stop-color="#9DA0EB" stop-opacity="0"/>
+    <stop offset=".45" stop-color="#9DA0EB" stop-opacity="1"/>
+    <stop offset=".7" stop-color="#9DA0EB" stop-opacity="1"/>
+    <stop offset="1" stop-color="#9DA0EB" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="fadeL" x1="0" x2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+    <stop offset=".15" stop-color="#fff" stop-opacity="1"/>
+    <stop offset=".85" stop-color="#fff" stop-opacity="1"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+  <mask id="m"><rect width="900" height="20" fill="url(#fadeL)"/></mask>
+</defs>
+<rect x="0" y="9.5" width="900" height="1" fill="url(#ln)"/>
+<g mask="url(#m)"><rect x="-160" y="9.0" width="160" height="2" rx="1" fill="url(#gl)"><animate id="G" attributeName="x" values="-160;900" begin="0s;G.begin+7s" dur="3.5s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".45 0 .25 1"/></rect></g>
+</svg>
